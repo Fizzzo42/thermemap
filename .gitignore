@@ -1,5 +1,5 @@
 node_modules/
 .wrangler/
-data/
-screenshots/
+/data/
+/screenshots/
 *.log
